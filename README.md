@@ -9,7 +9,7 @@
 من صفحة [Releases](../../releases/latest):
 
 - **أندرويد 10 وأحدث:** `HomeNet.apk`
-- **ويندوز 10 و11 ‏(64-bit):** `HomeNet.exe`، بيشتغل من غير تثبيت
+- **ويندوز 10 و11 ‏(64-bit):** `HomeNet-Windows.zip`، فك الضغط وافتح `HomeNet.exe` من غير تثبيت
 
 النسخ مش موقعة تجاريًا، فويندوز أو Play Protect ممكن يظهروا تحذير.
 

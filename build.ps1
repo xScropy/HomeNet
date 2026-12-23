@@ -5,6 +5,7 @@ if($Only -ne 'android'){
   & "$Tools\dotnet\dotnet.exe" publish "$root\windows\App" -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=none -o "$root\windows\App\bin\publish" --nologo -v q
   if($LASTEXITCODE){throw 'Windows build failed'}
   Copy-Item "$root\windows\App\bin\publish\HomeNet.exe" "$root\dist\HomeNet.exe" -Force
+  Compress-Archive "$root\dist\HomeNet.exe" "$root\dist\HomeNet-Windows.zip" -Force # what the release offers
 }
 if($Only -ne 'windows'){
   $env:JAVA_HOME="$Tools\jdk21"; $env:ANDROID_HOME="$Tools\android-sdk"; $a="$root\android"
