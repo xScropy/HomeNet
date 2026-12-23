@@ -1,0 +1,71 @@
+<Window x:Class="HomeNet.App.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:l="clr-namespace:HomeNet.App"
+        Width="980" Height="780" MinWidth="640" MinHeight="520" WindowStartupLocation="CenterScreen" Icon="app.ico">
+  <Grid Margin="28,18,28,0">
+    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+    <DockPanel>
+      <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+        <Button x:Name="RefreshBtn" Margin="0,0,8,0" Click="OnRefresh"><TextBlock Style="{StaticResource Glyph}" Text="&#xE72C;"/></Button>
+        <Button x:Name="LinkBtn" Margin="0,0,8,0" Click="OnLink"/>
+        <Button x:Name="SettingsBtn" Click="OnSettings"/>
+      </StackPanel>
+      <StackPanel Orientation="Horizontal">
+        <RadioButton x:Name="TabDevice" GroupName="tab" MinWidth="120" FontSize="16" FontWeight="SemiBold" Padding="14,8" Margin="0,0,6,0" Style="{StaticResource {x:Type ToggleButton}}" Checked="OnTab"/>
+        <RadioButton x:Name="TabHome" GroupName="tab" MinWidth="120" FontSize="16" FontWeight="SemiBold" Padding="14,8" Style="{StaticResource {x:Type ToggleButton}}" Checked="OnTab"/>
+      </StackPanel>
+    </DockPanel>
+    <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="0,16,-20,0" Padding="0,0,20,24">
+      <StackPanel>
+        <WrapPanel>
+          <StackPanel Orientation="Horizontal" Margin="0,0,24,0">
+            <RadioButton x:Name="KDay" Tag="Day" GroupName="k" Margin="0,0,4,0" MinWidth="70" Style="{StaticResource {x:Type ToggleButton}}" Checked="OnKind"/>
+            <RadioButton x:Name="KWeek" Tag="Week" GroupName="k" Margin="0,0,4,0" MinWidth="70" Style="{StaticResource {x:Type ToggleButton}}" Checked="OnKind"/>
+            <RadioButton x:Name="KMonth" Tag="Month" GroupName="k" Margin="0,0,4,0" MinWidth="70" Style="{StaticResource {x:Type ToggleButton}}" Checked="OnKind"/>
+            <RadioButton x:Name="KCustom" Tag="Custom" GroupName="k" MinWidth="70" Style="{StaticResource {x:Type ToggleButton}}" Checked="OnKind"/>
+          </StackPanel>
+          <StackPanel Orientation="Horizontal">
+            <Button x:Name="Prev" Click="OnPrev"><TextBlock x:Name="PrevG" Style="{StaticResource Glyph}" FontSize="12"/></Button>
+            <TextBlock x:Name="RangeText" FontSize="17" FontWeight="SemiBold" VerticalAlignment="Center" Margin="12,0"/>
+            <Button x:Name="Next" Click="OnNext"><TextBlock x:Name="NextG" Style="{StaticResource Glyph}" FontSize="12"/></Button>
+          </StackPanel>
+        </WrapPanel>
+        <StackPanel x:Name="CustomBox" Orientation="Horizontal" Margin="0,12,0,0" Visibility="Collapsed">
+          <TextBlock x:Name="FromL" VerticalAlignment="Center" Margin="0,0,8,0"/><DatePicker x:Name="From" SelectedDateChanged="OnDates"/>
+          <TextBlock x:Name="ToL" VerticalAlignment="Center" Margin="14,0,8,0"/><DatePicker x:Name="To" SelectedDateChanged="OnDates"/>
+        </StackPanel>
+        <WrapPanel x:Name="Scope" Margin="0,12,0,0"/>
+        <StackPanel x:Name="FilterBox" Orientation="Horizontal" Margin="0,12,0,0" Visibility="Collapsed">
+          <TextBlock x:Name="FilterText" VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,12,0"/>
+          <Button x:Name="FilterEdit" Margin="0,0,8,0" Click="OnEdit"/><Button x:Name="FilterClear" Click="OnClear"/>
+        </StackPanel>
+        <Border Style="{StaticResource Card}" Margin="0,14,0,0">
+          <StackPanel>
+            <DockPanel>
+              <Button x:Name="TableBtn" DockPanel.Dock="Right" VerticalAlignment="Top" Click="OnTable"/>
+              <StackPanel>
+                <TextBlock x:Name="TotalL" Style="{StaticResource Quiet}"/>
+                <StackPanel Orientation="Horizontal">
+                  <TextBlock x:Name="Total" FontSize="50" FontWeight="SemiBold"/>
+                  <TextBlock x:Name="TotalU" FontSize="20" VerticalAlignment="Bottom" Margin="8,0,0,10" Foreground="{DynamicResource TextFillColorSecondaryBrush}"/>
+                </StackPanel>
+                <TextBlock x:Name="Split" Style="{StaticResource Quiet}"/>
+                <TextBlock x:Name="Note" Style="{StaticResource Quiet}" TextWrapping="Wrap" Margin="0,4,0,0"/>
+              </StackPanel>
+            </DockPanel>
+            <l:Chart x:Name="Plot" Height="230" Margin="0,16,0,0"/>
+            <ListView x:Name="Table" MaxHeight="320" Margin="0,16,0,0" Visibility="Collapsed"/>
+          </StackPanel>
+        </Border>
+        <Grid Margin="0,14,0,0">
+          <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="14"/><ColumnDefinition/></Grid.ColumnDefinitions>
+          <Border x:Name="AppsCard" Style="{StaticResource Card}" VerticalAlignment="Top"><StackPanel><TextBlock x:Name="AppsL" FontSize="15" FontWeight="SemiBold" Margin="0,0,0,6"/><StackPanel x:Name="AppsBox"/><Button x:Name="MoreApps" HorizontalAlignment="Center" Margin="0,8,0,0" Click="OnMore"/></StackPanel></Border>
+          <StackPanel x:Name="Side" Grid.Column="2">
+            <Border x:Name="DevCard" Style="{StaticResource Card}" Margin="0,0,0,14"><StackPanel><TextBlock x:Name="DevL" FontSize="15" FontWeight="SemiBold" Margin="0,0,0,6"/><StackPanel x:Name="Devs"/><TextBlock x:Name="DevNote" Style="{StaticResource Quiet}" FontSize="12" Margin="0,8,0,0"/></StackPanel></Border>
+            <Border x:Name="NetCard" Style="{StaticResource Card}"><StackPanel><TextBlock x:Name="NetL" FontSize="15" FontWeight="SemiBold" Margin="0,0,0,6"/><StackPanel x:Name="Nets"/></StackPanel></Border>
+          </StackPanel>
+        </Grid>
+        <TextBlock x:Name="Footer" Style="{StaticResource Quiet}" FontSize="12" Margin="0,14,0,0" TextWrapping="Wrap"/>
+      </StackPanel>
+    </ScrollViewer>
+  </Grid>
+</Window>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="widget_small">النهارده</string>
+    <string name="widget_medium">النهارده والأسبوع والشهر</string>
+    <string name="widget_large">الشبكات والأجهزة</string>
+</resources>

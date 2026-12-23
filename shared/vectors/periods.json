@@ -1,0 +1,16 @@
+{
+  "comment": "start/end are local days, end exclusive. fromHour/toHour are UTC hours of the range. Egypt moves the clock at midnight, so one day a year starts at 01:00.",
+  "cases": [
+    {"kind":"day","day":"2026-12-23","tz":"Africa/Cairo","start":"2026-12-23","end":"2026-12-24","hours":24},
+    {"kind":"day","day":"2026-04-24","tz":"Africa/Cairo","start":"2026-04-24","end":"2026-04-25","hours":23},
+    {"kind":"day","day":"2026-10-29","tz":"Africa/Cairo","start":"2026-10-29","end":"2026-10-30","hours":25},
+    {"kind":"week","day":"2026-12-23","weekStart":6,"tz":"Africa/Cairo","start":"2026-12-19","end":"2026-12-26","hours":168},
+    {"kind":"week","day":"2026-12-19","weekStart":6,"tz":"Africa/Cairo","start":"2026-12-19","end":"2026-12-26","hours":168},
+    {"kind":"week","day":"2026-12-20","weekStart":1,"tz":"UTC","start":"2026-12-14","end":"2026-12-21","hours":168},
+    {"kind":"month","day":"2026-12-23","monthStart":1,"tz":"UTC","start":"2026-12-01","end":"2027-01-01","hours":744},
+    {"kind":"month","day":"2026-12-10","monthStart":15,"tz":"UTC","start":"2026-11-15","end":"2026-12-15","hours":720},
+    {"kind":"month","day":"2027-01-03","monthStart":15,"tz":"UTC","start":"2026-12-15","end":"2027-01-15","hours":744},
+    {"kind":"month","day":"2027-02-28","monthStart":31,"tz":"UTC","start":"2027-02-28","end":"2027-03-31","hours":744},
+    {"kind":"month","day":"2027-02-27","monthStart":31,"tz":"UTC","start":"2027-01-31","end":"2027-02-28","hours":672}
+  ]
+}
