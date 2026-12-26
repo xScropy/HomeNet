@@ -25,28 +25,63 @@ The numbers come from the record Android and Windows already keep, so you see th
 
 ## Features
 
+### See where it went
 - **By network and SIM.** Each Wi-Fi network and each SIM is counted separately, not lumped into "Wi-Fi" and "mobile".
-- **Top apps.** What each app used in a day, a week, a month or any dates you pick.
-- **The whole home.** Link devices with a QR code and see your home Wi-Fi's total across all of them.
-- **History on day one.** About 60 days on Windows and 90 on Android.
-- **Private by design.** Devices talk directly over your local network, encrypted. No account and no server.
-- **Widgets** for the Android home screen and the Windows desktop.
-- **Fits your plan.** Start the month on the day your package renews.
-- **English and Arabic**, light and dark.
+- **Top apps**, on each network or all of them.
+- **Any period.** Day, week, month, or dates you pick, with a chart of the busiest hours or days.
+- **History on day one.** About 60 days on Windows and 90 on Android, from before you installed it.
+
+### The whole home
+- Link phones and PCs with a QR code or a text code, and see your home Wi-Fi's total across all of them.
+- Top devices and top apps in the home. Every device keeps a copy, so the total shows even when one is off.
+- **Hotspots are counted once.** Mark a network as a phone's hotspot and it is not added twice.
+
+### Make it fit
+- Start the month on the day your **package renews**, and choose the first day of the week.
+- Rename networks, merge two names into one, and hide a device from the total.
+- **Widgets**: small, medium and large on Android, and a floating one on the Windows desktop.
+- **Light, dark or follow the system**, in English and Arabic.
+
+### Private
+- Devices talk directly over your local network, encrypted. No account and no server.
+- You choose whether your linked devices see your app names.
 
 ## Screenshots
 
+**Windows**
+
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/windows.png" alt="Windows: this device"><br><sub>Windows: this device</sub></td>
-    <td width="50%"><img src="docs/screenshots/windows-home.png" alt="Windows: the whole home"><br><sub>Windows: the whole home</sub></td>
+    <td width="50%"><img src="docs/screenshots/windows.png" alt="This device, light"><br><sub>This device, light</sub></td>
+    <td width="50%"><img src="docs/screenshots/windows-dark.png" alt="This device, dark"><br><sub>This device, dark</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/windows-home.png" alt="The whole home, light"><br><sub>The whole home, light</sub></td>
+    <td width="50%"><img src="docs/screenshots/windows-home-dark.png" alt="The whole home, dark"><br><sub>The whole home, dark</sub></td>
   </tr>
 </table>
 
+**The desktop widget**
+
 <p align="center">
-  <img src="docs/screenshots/android-device.png" alt="Android: this device" width="250">
-  <img src="docs/screenshots/android-home.png" alt="Android: the whole home" width="250">
-  <img src="docs/screenshots/android-data.png" alt="Android: mobile data by SIM" width="250">
+  <img src="docs/screenshots/widget-windows.png" alt="Desktop widget, light" width="300">
+  <img src="docs/screenshots/widget-windows-dark.png" alt="Desktop widget, dark" width="300">
+</p>
+
+**Android, light**
+
+<p align="center">
+  <img src="docs/screenshots/android-device.png" alt="This device" width="250">
+  <img src="docs/screenshots/android-home.png" alt="The whole home" width="250">
+  <img src="docs/screenshots/android-data.png" alt="Mobile data by SIM" width="250">
+</p>
+
+**Android, dark**
+
+<p align="center">
+  <img src="docs/screenshots/android-device-dark.png" alt="This device, dark" width="250">
+  <img src="docs/screenshots/android-home-dark.png" alt="The whole home, dark" width="250">
+  <img src="docs/screenshots/android-data-dark.png" alt="Mobile data by SIM, dark" width="250">
 </p>
 
 <p align="center"><sub>Screens show sample data.</sub></p>
