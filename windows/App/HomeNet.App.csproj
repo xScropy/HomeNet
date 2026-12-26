@@ -6,7 +6,7 @@
     <UseWindowsForms>true</UseWindowsForms>
     <AssemblyName>HomeNet</AssemblyName>
     <RootNamespace>HomeNet.App</RootNamespace>
-    <Version>1.2.0</Version>
+    <Version>1.2.1</Version>
     <!-- It sits in the tray all day: prefer a small footprint over throughput. -->
     <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
     <TieredPGO>false</TieredPGO>

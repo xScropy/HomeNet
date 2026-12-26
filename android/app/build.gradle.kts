@@ -6,7 +6,7 @@ android {
     namespace = "net.homenet"
     compileSdk = 36
     buildToolsVersion = "36.0.0"
-    defaultConfig { applicationId = "net.homenet"; minSdk = 29; targetSdk = 36; versionCode = 5; versionName = "1.2.0" }
+    defaultConfig { applicationId = "net.homenet"; minSdk = 29; targetSdk = 36; versionCode = 6; versionName = "1.2.1" }
     buildFeatures { compose = true; aidl = true }
     signingConfigs {
         if (keys.isNotEmpty()) create("release") {

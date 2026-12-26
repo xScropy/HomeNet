@@ -126,7 +126,7 @@ public partial class MainWindow : Window
 
     RadioButton Chip(string text, bool on, string group, Action pick)
     {
-        var b = new RadioButton { Content = new TextBlock { Text = text } /* plain text would lose its first underscore */, IsChecked = on, GroupName = group, Margin = new(0, 0, 6, 6), Style = (Style)FindResource(typeof(System.Windows.Controls.Primitives.ToggleButton)) };
+        var b = new RadioButton { Content = text.Replace("_", "__") /* a single underscore would mark a shortcut key and disappear */, IsChecked = on, GroupName = group, Margin = new(0, 0, 6, 6), Style = (Style)FindResource(typeof(System.Windows.Controls.Primitives.ToggleButton)) };
         AutomationProperties.SetName(b, text);
         b.Checked += (_, _) => { if (!_busy) { pick(); Render(); } };
         return b;
